@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[31602,["/propozice-hilbert-interiery-next/_next/static/chunks/0dsonjwifjj9n.js","/propozice-hilbert-interiery-next/_next/static/chunks/0aip4ay3svz~m.js"],"ViewportBoundary"]
+3:I[31602,["/propozice-hilbert-interiery-next/_next/static/chunks/0dsonjwifjj9n.js","/propozice-hilbert-interiery-next/_next/static/chunks/0aip4ay3svz~m.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hilbert Interiéry s.r.o. — Vybavení interiérů na míru"}],["$","meta","1",{"name":"description","content":"Kompletní vybavení interiérů škol, kanceláří a firem — multimediální učebny, šatny, vstupní haly. Dětmarovice, realizace po celé ČR."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"YC_kOtpf1edU54L1mBM3N"}

@@ -1,0 +1,9 @@
+1:"$Sreact.fragment"
+2:I[53895,["/propozice-hilbert-interiery-next/_next/static/chunks/0dsonjwifjj9n.js","/propozice-hilbert-interiery-next/_next/static/chunks/0aip4ay3svz~m.js"],"ClientPageRoot"]
+3:I[87412,["/propozice-hilbert-interiery-next/_next/static/chunks/0dsonjwifjj9n.js","/propozice-hilbert-interiery-next/_next/static/chunks/0aip4ay3svz~m.js","/propozice-hilbert-interiery-next/_next/static/chunks/0si4sy7gdckuw.js","/propozice-hilbert-interiery-next/_next/static/chunks/032d2n2~gwxqn.js"],"default"]
+6:I[31602,["/propozice-hilbert-interiery-next/_next/static/chunks/0dsonjwifjj9n.js","/propozice-hilbert-interiery-next/_next/static/chunks/0aip4ay3svz~m.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/propozice-hilbert-interiery-next/_next/static/chunks/0si4sy7gdckuw.js","async":true}],["$","script","script-1",{"src":"/propozice-hilbert-interiery-next/_next/static/chunks/032d2n2~gwxqn.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"YC_kOtpf1edU54L1mBM3N"}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null

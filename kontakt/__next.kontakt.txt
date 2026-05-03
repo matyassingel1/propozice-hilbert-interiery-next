@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[97365,["/propozice-hilbert-interiery-next/_next/static/chunks/0dsonjwifjj9n.js","/propozice-hilbert-interiery-next/_next/static/chunks/0aip4ay3svz~m.js"],"default"]
+3:I[91006,["/propozice-hilbert-interiery-next/_next/static/chunks/0dsonjwifjj9n.js","/propozice-hilbert-interiery-next/_next/static/chunks/0aip4ay3svz~m.js"],"default"]
+4:[]
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"YC_kOtpf1edU54L1mBM3N"}
